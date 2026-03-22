@@ -1,26 +1,27 @@
-# ETL Project with Data Fusion, Airflow, and BigQuery
+🔄 ETL Pipeline using Data Fusion, Airflow & BigQuery
 
-This repository contains code and configuration files for an Extract, Transform, Load (ETL) project using Google Cloud Data Fusion for data extraction, Apache Airflow/Composer for orchestration, and Google BigQuery for data loading.
+This project builds an end-to-end ETL pipeline on Google Cloud Platform using Data Fusion, Airflow (Cloud Composer), and BigQuery.
 
-Refer youtube Video for this project
+📌 Overview
+Extract: Data using Python
+Transform: Data cleaning, masking & encoding in Cloud Data Fusion
+Load: Store processed data in BigQuery
+Orchestrate: Automate pipeline using Airflow DAGs
+⚙️ Workflow
+Data ➡️ Python ➡️ Data Fusion ➡️ BigQuery ➡️ Airflow
+🧰 Tech Stack
+Google Cloud Platform (GCP)
+Cloud Data Fusion
+Apache Airflow (Cloud Composer)
+BigQuery
+Python
+🧠 Key Learnings
+Built scalable ETL pipeline
+Implemented data masking techniques
+Automated workflows using Airflow
+Integrated multiple GCP services
+⭐ Highlights
 
-Part 1  :   [![YouTube](https://img.shields.io/badge/YouTube-Video-red)](https://youtu.be/lMaZnZldxcE)
-Part 2  :   [![YouTube](https://img.shields.io/badge/YouTube-Video-red)]((https://youtu.be/kxV4_xDchCc))
-
-
-
-
-## Overview
-
-The project aims to perform the following tasks:
-
-1. **Data Extraction**: Extract data using python.
-2. **Data Masking**: Apply data masking & encoding techniques to sensitive information in Cloud Data Fusion before loading it into BigQuery.
-3. **Data Loading**: Load transformed data into Google BigQuery tables.
-4. **Orchestration**: Automate complete Data pipeline using Airflow ( Cloud Composer )
-
-![image](https://github.com/vishal-bulbule/etl-pipeline-datafusion-airflow/assets/143475073/755818fe-1cd3-4e1c-827d-35b963d6f414)
-
-## Architecture
-
-![image](https://github.com/vishal-bulbule/etl-pipeline-datafusion-airflow/assets/143475073/0ea51bdb-99cc-4abf-8ccc-8be721462fc3)
+✔ End-to-end ETL pipeline
+✔ Secure data processing
+✔ Automated orchestration
